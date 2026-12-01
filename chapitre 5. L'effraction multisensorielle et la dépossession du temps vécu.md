@@ -1,4 +1,4 @@
-Chapitre 5 : L'effraction multisensorielle et la dépossession du temps vécu
+## Chapitre 5 : L'effraction multisensorielle et la dépossession du temps vécu
 
 Dans la représentation courante, la pudeur et la nudité sont presque exclusivement pensées sous l'angle du visuel : ce qui est vu, ce qui est caché, le rideau que l'on tire ou la serviette que l'on pose sur le corps. Or, l'expérience vécue en milieu d'hébergement révèle que la mise à nu déborde largement le seul champ du regard. Être déshabillé et lavé par un tiers expose simultanément la personne aidée à une invasion multisensorielle — acoustique, thermique et tactile — ainsi qu'à une dépossession temporelle. Lorsque l'environnement immédiat du soin est imposé sans tenir compte de la sensibilité propre de la personne, ce n'est plus seulement la peau qui est mise à nu : c'est l'espace perceptif tout entier qui peut se trouver envahi.
 
