@@ -1,4 +1,4 @@
-# Chapitre 3 : L'histoire incarnée du territoire corporel — De l'ouverture à l'abandon
+o# Chapitre 3 : L'histoire incarnée du territoire corporel — De l'ouverture à l'abandon
 
 Si la cascade des deuils fragilise l'ensemble des personnes entrant en milieu d'hébergement, la manière dont chacune traverse l'exposition de sa nudité demeure profondément singulière. Un être humain ne franchit jamais le seuil d'un CHSLD ou d'une RPA avec un rapport neutre ou uniforme à son corps : il y arrive avec une **histoire incarnée**, façonnée par des décennies de relations, d'habitudes perceptives et de négociations silencieuses avec le regard d'autrui. Certaines personnes ont construit toute leur vie des frontières étanches autour de leur espace privé ; d'autres ont cultivé une aisance spontanée à aller vers les autres ; d'autres encore n'ont jamais véritablement délimité le territoire de leur propre corps. Comprendre ces trajectoires biographiques est indispensable pour éviter de confondre l'aisance relationnelle passée avec une acceptation sereine de la dépendance présente.
 
