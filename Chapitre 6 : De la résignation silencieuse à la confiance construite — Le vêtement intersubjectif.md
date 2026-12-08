@@ -46,7 +46,25 @@ Dans cette perspective, la manière dont la personne aidée habite sa nudité n'
 
 ---
 
-## 4. Démêler deux postures opposées : résignation contrainte contre confiance construite
+## 4. Métonymie relationnelle et régulation de la distance dans le soin
+
+Pour comprendre ce qui fait basculer une interaction de soin vers l'intrusion ou, au contraire, vers une rencontre habitable, il faut examiner comment la proximité est produite ou déréglée dans l'échange. La **métonymie relationnelle** cesse ici d'être un simple glissement de mots pour devenir un opérateur de distance relationnelle : ce qui circule entre deux personnes n'est pas nécessairement une signification partagée, mais parfois une proximité fabriquée, une familiarité projetée ou une association instrumentalisée.
+
+En posant $A_s$ comme l'association signifiante, $F_r$ comme la familiarité relationnelle construite et $D$ comme la distance relationnelle effective, le principe fondamental demeure que la proximité du signifiant ne vaut pas la proximité des sujets. Le court-circuit relationnel survient dès que $A_s$ ou $F_r$ prétend déterminer $D$ sans construction relationnelle suffisante, selon deux vecteurs inverses :
+
+* **Vecteur A (fausse familiarité par association)** : un détail ou un voisinage de surface (un mot, un ton, un objet) est traité comme la preuve d'une intimité déjà construite, faisant l'économie du temps de l'apprivoisement.
+* **Vecteur B (fausses associations par familiarité)** : une familiarité préexistante ou une évidence interne impose sa grille de lecture à des éléments contigus du présent, rattachant le voisinage à une trame déjà fermée.
+
+Ces vecteurs permettent de distinguer quatre régimes opératoires dans la dynamique relationnelle :
+
+1. **Régime de simulation *(histrionique)*** : dominé par le Vecteur A, il saisit un détail chez l'autre pour installer une connivence immédiate ou théâtrale, abolissant artificiellement la distance sans réciprocité réelle.
+2. **Régime de capture *(psychotique)*** : dominé par le Vecteur B, il rabat chaque élément contigu perçu sur une trame interne autoréférentielle, effaçant l'altérité de l'autre au profit d'une signification imposée.
+3. **Régime d'instrumentation *(sociopathique)*** : il scrute et manipule délibérément les Vecteurs A et B pour sonder les repères d'autrui et orienter la relation dans une asymétrie contrôlée, où l'ouverture de l'autre contraste avec la clôture de celui qui manœuvre.
+4. **Métonymie relationnelle ouverte *(contrepoint)*** : ici, $D$ régule $A_s$ et laisse $F_r$ se construire dans la durée. Les associations restent provisoires et révisables, l'altérité garde sa distance propre et la contiguïté ne se substitue jamais à la rencontre réelle.
+
+---
+
+## 5. Démêler deux postures opposées : résignation contrainte contre confiance construite
 
 L'une des plus grandes sources de malentendu en milieu d'hébergement tient au fait que le fonctionnement administratif confond régulièrement deux attitudes intérieures radicalement opposées, parce qu'elles produisent toutes deux une apparente docilité pendant le soin :
 
@@ -61,7 +79,7 @@ Confondre la résignation avec la confiance revient à valider le piège de la d
 
 ---
 
-## 5. Théorie et clinique du « vêtement intersubjectif »
+## 6. Théorie et clinique du « vêtement intersubjectif »
 *(Proposition conceptuelle centrale de l'ouvrage)*
 
 Lorsque le vêtement matériel est retiré pour permettre le soin et que la maison familiale n'est plus là pour abriter le sujet, comment restaurer la fonction de contenance et de pare-excitation du *Moi-peau* décrite par Didier Anzieu ?
@@ -78,7 +96,7 @@ Puisque la personne a perdu le contrôle de son logement et de son autonomie glo
 Tisser un vêtement intersubjectif exige de respecter la singularité perceptive de chaque résident. Lorsque le bruit blanc et la réverbération d'une douche saturent l'espace auditif et perturbent le monde intérieur d'une personne (notamment en contexte de schizophrénie ou de vulnérabilité sensorielle), renoncer à la douche automatique au profit d'une toilette au lit calme et silencieuse n'est pas un recul clinique : c'est un acte de protection phénoménologique. De même, vérifier la disponibilité intérieure de la personne avant d'entamer le déshabillage — plutôt que d'imposer l'horaire administratif au moment où elle est « ailleurs » — réconcilie le temps du soin avec le temps vécu.
 
 ### D. La parole habitée et le maintien du statut de sujet
-Enfin, la voix de l'aidant agit comme un fil qui maintient la continuité identitaire de la personne aidée. Ni le silence glacial (qui réduit le corps à une chose inerte), ni le bavardage artificiel (qui nie la gravité de la mise à nu), la parole ajustée nomme sobrement le geste avant qu'il ne touche la peau, s'adresse à l'histoire et à la dignité de l'adulte présent, et reconnaît implicitement le courage silencieux que demande le fait de se laisser aider.
+Enfin, la voix de l'aidant agit comme un fil qui maintient la continuité identitaire de la personne aidée. Ni le silence glacial (qui réduit le corps à une chose inerte), ni le bavardage artificiel ou la fausse familiarité qui mimerait une intimité non construite, la parole ajustée relève d'une **métonymie relationnelle ouverte**. Nommer sobrement ce qu'on vient faire avant même que la main ne touche la peau donne un indice clair à la personne soignée sur l'humilité du geste, la déférence et le souci de la préserver de cette nudité induite — y compris en respectant la frontière des zones fragiles des téguments, là où la peau est amincie, irritée, lésée ou intime. Cette parole s'adresse à l'histoire et à la dignité de l'adulte présent, et reconnaît implicitement le courage silencieux que demande le fait de se laisser aider.
 
 Ainsi tissé geste après geste, le vêtement intersubjectif relève d'une véritable éthique de l'**hospitalité** : bien que le soin s'inscrive dans un cadre professionnel codifié, il consiste à accueillir l'autre dans sa vulnérabilité sans jamais chercher à posséder son intimité (Derrida, 1997), en restaurant l'appel éthique du visage au cœur même du corps exposé (Levinas, 1961). Cette posture incarne la phase de *réceptivité* du *care* — où l'attention se règle sur la réponse réelle de la personne aidée plutôt que sur la seule exécution d'une tâche (Tronto, 1993 ; Paperman et Laugier, 2005 ; Brugère, 2011) — ainsi que cette *disponibilité* intérieure par laquelle le soignant offre une présence humaine véritable plutôt qu'un simple passage technique (Marcel, 1959 ; Hesbeen, 1997).
 
