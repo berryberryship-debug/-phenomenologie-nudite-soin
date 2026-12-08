@@ -106,6 +106,35 @@ Pour mesurer ce que produit cette attention ajustée, il suffit d'observer une t
 
 ---
 
+## Annexe 2 : La métonymie relationnelle dans l'acte de subcevoir
+
+*(Modèle théorique et heuristique accompagnant le Chapitre 6)*
+
+Dans le cadre d'une phénoménologie de la relation de soin, la **métonymie relationnelle** ne désigne plus seulement un glissement interne entre des mots. Elle constitue un opérateur de distance relationnelle qui agit au niveau de la **subception** — entendue, au sens rogérien et à la suite des travaux historiques de Richard S. Lazarus et Robert A. McCleary (1951), comme une discrimination préconsciente de la valence d'un stimulus avant sa représentation consciente. Avant même qu'une situation ne soit clairement identifiée et symbolisée, l'organisme en évalue implicitement la tonalité, la sécurité ou la menace potentielle.
+
+La métonymie relationnelle peut ainsi fonctionner selon deux vecteurs inverses qui organisent trop rapidement la distance à autrui :
+
+### 1. Les deux vecteurs de la métonymie relationnelle
+
+* **Vecteur A — La fausse familiarité par association** : Un élément superficiel — un mot, un ton de voix, une expression, un contexte partagé — est subcevé comme porteur d'une proximité déjà constituée. Avant même que cette interprétation ne devienne pleinement consciente, l'association produit une impression de connivence ou d'intimité. Le voisinage perceptif est alors vécu comme un indice de familiarité, alors que cette proximité n'a pas été construite dans la durée : l'association engendre une familiarité fictive.
+* **Vecteur B — Les fausses associations produites par la familiarité** : Dans le mouvement inverse, une familiarité préalable — issue d'une expérience ancienne, d'une certitude ou d'une projection — oriente la subception des éléments présents. Ceux-ci sont spontanément sélectionnés, rapprochés et interprétés à partir d'une trame déjà disponible. La familiarité ne résulte plus de l'association : elle la précède et la commande, transformant des éléments seulement contigus en indices supposés cohérents d'une même réalité.
+
+### 2. Déploiement selon trois régimes de court-circuit relationnel
+
+1. **Régime à traits histrioniques *(saturation par le vecteur A)*** : Un détail saisi chez l'autre est immédiatement subcevé comme le signe d'une connivence (un mot devient une confidence, un ton devient une proximité). La conscience réflexive élabore ensuite cette impression sous la forme d'une relation théâtralisée. L'espace entre les interlocuteurs est aboli par une proximité simulée, franchissant la frontière du privé sans construction réciproque.
+2. **Régime à fonctionnement psychotique *(enfermement par le vecteur B)*** : Une certitude autoréférentielle, une empreinte ancienne ou une trame interprétative préexistante oriente la subception de chaque élément extérieur. La contiguïté temporelle, spatiale ou contextuelle risque d'être vécue comme une identité de sens, effaçant progressivement l'altérité d'autrui au profit d'une totalité déjà fermée. *(Note méthodologique : cette description demeure strictement phénoménologique et ne suffit pas à établir un diagnostic clinique ; elle peut recouvrir des expériences aussi diverses qu'une conviction délirante, une dissociation, une hypervigilance post-traumatique ou une erreur d'interprétation.)*
+3. **Régime d'instrumentation interpersonnelle *(mobilisation stratégique des vecteurs A et B)*** : L'interlocuteur observe délibérément les repères de l'autre pour produire une familiarité mimétique adaptée à ses attentes (vecteur A) ou orienter ses déductions (vecteur B). La relation devient asymétrique : la fenêtre perceptive de la personne vulnérable est sondée et ouverte, tandis que celle de l'émetteur demeure close.
+
+### 3. Contrepoint : la métonymie relationnelle ouverte
+
+Dans le soin intime, le **vêtement intersubjectif** repose sur une **métonymie relationnelle ouverte** : la distance effective ($D$) régule les associations immédiates ($A_s$) et laisse la familiarité ($F_r$) se construire lentement dans la durée. Les indices perçus demeurent provisoires et révisables, la contiguïté physique exigée par le geste d'hygiène ne se substitue jamais à une intimité supposée acquise, et l'altérité de la personne accompagnée conserve sa frontière propre.
+
+### 4. Limites empiriques
+
+L'application de la subception à ce modèle de métonymie relationnelle demeure une hypothèse théorique plutôt qu'un mécanisme directement démontré. Les travaux expérimentaux historiques sur la discrimination préconsciente de stimuli affectifs ont suscité des débats méthodologiques et ne permettent pas, à eux seuls, d'établir que les régimes décrits correspondent à des processus psychologiques distincts ou mesurables. Il convient donc de distinguer la subception, entendue comme traitement préconscient d'une valence, des interprétations relationnelles conscientes attribuées rétrospectivement. Ce modèle possède une valeur heuristique et phénoménologique, mais sa validation empirique nécessiterait des protocoles expérimentaux et longitudinaux spécifiques.
+
+---
+
 ## Conclusion du chapitre
 
 Le passage de la résignation à la confiance ne s'obtient jamais par décret ni par simple habitude institutionnelle. La confiance naît au moment précis où la personne aidée découvre que sa nudité n'entraîne pas l'abolition de ses frontières : même sans vêtements et sans maison, son espace intérieur demeure reconnu, respecté et protégé par la justesse de celui qui prend soin d'elle.
