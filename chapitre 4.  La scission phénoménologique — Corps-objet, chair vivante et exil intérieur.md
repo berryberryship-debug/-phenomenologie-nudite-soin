@@ -1,4 +1,4 @@
-Chapitre 4 : La scission phénoménologique — Corps-objet, chair vivante et exil intérieur
+## Chapitre 4 : La scission phénoménologique — Corps-objet, chair vivante et exil intérieur
 ​Après avoir retracé la chronologie des deuils qui précèdent le placement et l'histoire biographique qui façonne le rapport de chacun à son espace privé, il convient d'entrer au cœur même de l'événement : l'instant précis où le vêtement tombe, où le regard d'un inconnu se pose sur la peau et où une main étrangère accomplit le geste d'hygiène.
 ​Que se passe-t-il alors dans la conscience de la personne aidée ? Comment un être humain parvient-il à traverser cette exposition sans effondrement identitaire ?
 ​À cet instant critique où le tissu — ultime enveloppe sociale et identitaire — cesse d'interposer sa médiation entre le sujet et le monde, l'épiderme subit une mutation radicale de statut. La peau cesse d'être une frontière souple et discrète par laquelle un sujet actif explore son environnement pour basculer vers ce qu'il convient de nommer une peau-état.
