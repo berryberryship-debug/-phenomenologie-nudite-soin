@@ -5,7 +5,7 @@ Essai en humanités médicales, bioéthique clinique et phénoménologie du corp
 ## Architecture de l'ouvrage
 
 - [`00_introduction.md`](./00_introduction.md) — Le paradoxe de la nudité en milieu d'hébergement
-- [`01_etat_des_lieux.md`](./01_etat_des_lieux.md) — La pudeur et le corps dans la littérature du soin (Gagnon, Anchisi, Lawler, Goffman, Le Breton)
+- [`01_etat_des_lieux.md`](./01_etat_des_lieux.md) — La pudeur et le corps dans la littérature du soin : bioéthique québécoise, somologie, institution totale, anthropologie du corps et éthiques du *care* (Gagnon & Marcotte, Anchisi & Gagnon, Lawler, Goffman, Le Breton, Tronto, Brugère, Paperman & Laugier)
 - [`02_cascade_des_deuils.md`](./02_cascade_des_deuils.md) — L'érosion en cascade et le piège de la dernière frontière (Bachelard, Anzieu)
 - [`03_territoire_corporel.md`](./03_territoire_corporel.md) — L'histoire incarnée de l'image de soi : de l'ouverture à l'abandon (Schilder, Hall, Scheler)
 - [`04_scission_phenomenologique.md`](./04_scission_phenomenologique.md) — Corps-objet, chair vivante et exil intérieur (Henry, Merleau-Ponty, Sartre)
