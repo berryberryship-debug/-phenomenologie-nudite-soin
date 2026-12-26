@@ -1,4 +1,4 @@
-# Chapitre 2 : La cascade des deuils et le piège de la dernière frontière
+## Chapitre 2 : La cascade des deuils et le piège de la dernière frontière
 
 On parle volontiers d'« entrée en hébergement » comme d'un simple déménagement administratif, d'une adresse que l'on change sur une carte, d'une chambre plus pratique et plus sûre que l'on rejoint lorsque le logement d'autrefois devient trop vaste ou trop difficile à entretenir. Les brochures parlent de milieux de vie, de chambres individuelles, de services disponibles vingt-quatre heures sur vingt-quatre et d'accompagnement personnalisé. Ce vocabulaire a sa logique pratique, mais il passe sous silence le séisme silencieux qui précède l'instant même où un préposé rabat un drap pour la première fois : la nudité imposée en CHSLD ou en résidence pour personnes âgées ne tombe jamais dans un espace encore vierge. Elle frappe un être humain déjà dépouillé, couche après couche, des remparts ordinaires qui lui permettaient autrefois de séparer son intérieur du reste du monde.
 
