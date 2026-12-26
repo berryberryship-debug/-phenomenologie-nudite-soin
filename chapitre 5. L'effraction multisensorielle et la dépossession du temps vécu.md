@@ -1,4 +1,4 @@
-# Chapitre 5 : L'effraction multisensorielle et la dépossession du temps vécu
+## Chapitre 5 : L'effraction multisensorielle et la dépossession du temps vécu
 
 Il est à peine sept heures du matin. La porte de la salle d'eau se referme sur un bruit de carrelage froid, et déjà le jet de la douche s'abat contre la paroi en un grondement continu. La vapeur monte trop vite, l'air hors du rideau glace les épaules découvertes, et des mains étrangères savonnent, tournent et essuient un corps qui n'a pas encore eu le temps de se réveiller. Dans cette scène ordinaire, ce n'est plus seulement le regard qui dénude : c'est l'espace perceptif tout entier qui fait irruption.
 
